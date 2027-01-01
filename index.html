@@ -5,28 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shop của tôi</title>
 <style>
-  body { margin: 0; min-height: 100vh;
-         background: linear-gradient(180deg, #fff3e8, #fffdfb); }
-
-  .thanh { height: 64px;
-           background: linear-gradient(90deg, #081a33, #123a66, #081a33);
-           border-bottom: 4px solid #ffc233;
-           text-align: center; font-family: Arial, sans-serif; font-weight: bold; }
-
-  .banner { height: 280px;
-            background:
-              radial-gradient(circle at 82% 25%, #ffe08a, transparent 40%),
-              radial-gradient(circle at 10% 90%, #e8264d, transparent 45%),
-              linear-gradient(120deg, #f4431f, #ff7a18, #ffa62b);
-            border-radius: 0 0 40px 40px;
-            box-shadow: 0 12px 30px #f4431f33; }
+body { margin: 0; min-height: 100vh; background: linear-gradient(180deg, #fff3e8, #fffdfb); }
+.thanh { height: 64px; background: linear-gradient(90deg, #081a33, #123a66, #081a33); border-bottom: 4px solid #ffc233; font-family: Arial, sans-serif; font-weight: bold; color: #fff; font-size: clamp(24px, 6vw, 38px); display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+.banner { height: 280px; background: radial-gradient(circle at 82% 25%, #ffe08a, transparent 40%), radial-gradient(circle at 10% 90%, #e8264d, transparent 45%), linear-gradient(120deg, #f4431f, #ff7a18, #ffa62b); border-radius: 0 0 40px 40px; box-shadow: 0 12px 30px #f4431f33; }
 </style>
 </head>
 <body>
-  <div class="thanh"><svg width="96%" height="64">
-    <text x="0" y="44" textLength="100%" lengthAdjust="spacingAndGlyphs"
-          fill="#fff" font-size="34">Nguyen Chi Thanh</text>
-  </svg></div>
-  <div class="banner"></div>
+<div class="thanh">Nguyen Chi Thanh</div>
+<div class="banner"></div>
 </body>
 </html>
