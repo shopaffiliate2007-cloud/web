@@ -1,23 +1,28 @@
 <!doctype html>
 <html lang="vi">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shop của tôi</title>
-<style>
-  :root {
-    --thanh: #ff5f3d;   /* thanh trên cùng */
-    --banner: #ffb199;  /* khối lớn */
-    --nen: #fff6f0;     /* nền web */
-    --o: #ffe3d6;       /* các ô sản phẩm */
-  }
-  body { margin: 0; background: var(--nen); }
-  .thanh { height: 60px; background: var(--thanh); }
-  .banner { height: 260px; background: var(--banner); }
-  .luoi { max-width: 1000px; margin: auto; padding: 20px; display: grid;
-          grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 20px; }
-  .luoi div { height: 190px; border-radius: 18px; background: var(--o); }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop của tôi</title>
+  <style>
+    /* Nền cuối trang */
+    body {
+      margin: 0;
+      background: #fff6f0;
+    }
+
+    /* Ô trên: đen xanh */
+    .thanh {
+      height: 60px;
+      background: #0b1f3a;
+    }
+
+    /* Ô giữa: cam chuyển màu */
+    .banner {
+      height: 260px;
+      background: linear-gradient(90deg, #ff5f1f, #ffc371);
+    }
+  </style>
 </head>
 <body>
   <div class="thanh"></div>
