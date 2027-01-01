@@ -1,28 +1,26 @@
 <!doctype html>
 <html lang="vi">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shop của tôi</title>
-  <style>
-    /* Nền cuối trang */
-    body {
-      margin: 0;
-      background: #fff6f0;
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop của tôi</title>
+<style>
+  body { margin: 0; min-height: 100vh;
+         background: linear-gradient(180deg, #fff3e8, #fffdfb); }
 
-    /* Ô trên: đen xanh */
-    .thanh {
-      height: 60px;
-      background: #0b1f3a;
-    }
+  .thanh { height: 64px;
+           background: linear-gradient(90deg, #081a33, #123a66, #081a33);
+           border-bottom: 4px solid #ffc233;
+           box-shadow: 0 4px 16px #081a3340; }
 
-    /* Ô giữa: cam chuyển màu */
-    .banner {
-      height: 260px;
-      background: linear-gradient(90deg, #ff5f1f, #ffc371);
-    }
-  </style>
+  .banner { height: 280px;
+            background:
+              radial-gradient(circle at 82% 25%, #ffe08a, transparent 40%),
+              radial-gradient(circle at 10% 90%, #e8264d, transparent 45%),
+              linear-gradient(120deg, #f4431f, #ff7a18, #ffa62b);
+            border-radius: 0 0 40px 40px;
+            box-shadow: 0 12px 30px #f4431f33; }
+</style>
 </head>
 <body>
   <div class="thanh"></div>
